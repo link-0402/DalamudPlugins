@@ -21,7 +21,7 @@
     "Author": "Luci",
     "Name": "XIV Instant Edit",
     "InternalName": "InstantEdit",
-    "AssemblyVersion": "3.0.1.0",
+    "AssemblyVersion": "3.0.2.0",
     "Description": "Enables easy importing of Penumbra model files in Blender and exporting them back to the game with just a single click. Provides various utilities and settings to make mod creation and editing easier and faster.",
     "Punchline": "Send Penumbra model files to Blender and back with a single click.",
     "ApplicableVersion": "any",
@@ -45,8 +45,8 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796922898,
-    "Changelog": "### 3.0.1\n- Animations: jiggle, impact and tail bone layers. Save bone layers as presets, and play an edited face from an expression library on an emote such as /smile.\n- Mod Browser: files show as nodes joined by wires. Material set-up finds more maps, colour variants and part masks can be made dyeable, and gear can get a glow or particle effect.\n- Mod windows: the path menu offers the mod's own paths, and a file's game path can be changed.\n- On Screen: Make unique gives a texture's material its own copy.\n- Fixes for IK hip turns, elbows in Natural joints and Fix clipping, Smooth jitter, Save to Stash and physics save history.\n- The Blender add-on updates to 3.0.1."
+    "LastUpdate": 1797196824,
+    "Changelog": "### 3.0.2\n- Mod Browser: an option can have its own model, material, texture or skeleton entry. The build window has Undo and Redo and a Files view, node views zoom with Ctrl and the wheel, and Clean up moves what every option shares into the default files.\n- Texture Editor: paintable overlays from image files that mirror to the other side.\n- On Screen: hover the VRAM or triangle count to see what each item costs.\n- Make face asymmetric writes straight into your mods, and save history undo also removes files a save added.\n- Animations: a moving face saved from Edit face plays whole on its emote, and the Timeline's Slappy button pairs you and your partners.\n- Hair skeletons get bun chains, and the material editor's Sway goes higher.\n- Fixes for gear material set-up, model redraws, placeholder warnings, texture sessions and skirt physics.\n- The Blender add-on updates to 3.0.2: Hair Wind export option, Blender 5.3 and later."
   },
   {
     "Author": "Luci",
