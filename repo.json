@@ -21,7 +21,7 @@
     "Author": "Luci",
     "Name": "XIV Instant Edit",
     "InternalName": "InstantEdit",
-    "AssemblyVersion": "3.0.2.0",
+    "AssemblyVersion": "3.0.3.0",
     "Description": "Enables easy importing of Penumbra model files in Blender and exporting them back to the game with just a single click. Provides various utilities and settings to make mod creation and editing easier and faster.",
     "Punchline": "Send Penumbra model files to Blender and back with a single click.",
     "ApplicableVersion": "any",
@@ -45,8 +45,8 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797196824,
-    "Changelog": "### 3.0.2\n- Mod Browser: an option can have its own model, material, texture or skeleton entry. The build window has Undo and Redo and a Files view, node views zoom with Ctrl and the wheel, and Clean up moves what every option shares into the default files.\n- Texture Editor: paintable overlays from image files that mirror to the other side.\n- On Screen: hover the VRAM or triangle count to see what each item costs.\n- Make face asymmetric writes straight into your mods, and save history undo also removes files a save added.\n- Animations: a moving face saved from Edit face plays whole on its emote, and the Timeline's Slappy button pairs you and your partners.\n- Hair skeletons get bun chains, and the material editor's Sway goes higher.\n- Fixes for gear material set-up, model redraws, placeholder warnings, texture sessions and skirt physics.\n- The Blender add-on updates to 3.0.2: Hair Wind export option, Blender 5.3 and later."
+    "LastUpdate": 1797338446,
+    "Changelog": "### 3.0.3\n- Animations: Load as different race on an actor's right-click menu edits another race's version of an emote for your character.\n- Animations: Use for and All races give a finished moving face to every race and face, also in your expression library.\n- Animations: emotes that play differently without a target, such as /dote, are listed and saved as a pair, and the save popup's No sounds option tick chooses whether a copy without sounds is written.\n- Make face asymmetric: Automatically only rewrites textures and never splits the face model.\n- Fixes for animations from swap-only mods, looped sounds, the face texture centre line and Xaela, Lost, Veena and Au Ra skin materials.\n- The Blender add-on updates to 3.0.3: Hair Wind works on imported mod hair, and a greyed out Use Create Mashup says why."
   },
   {
     "Author": "Luci",
