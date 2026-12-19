@@ -107,6 +107,7 @@
     "Punchline": "Posing and scene tools for GPose.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/link-0402/Instant-Pose",
+    "IconUrl": "https://raw.githubusercontent.com/link-0402/Instant-Pose/main/InstantPose/images/icon.png",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
     "LoadRequiredState": 0,
