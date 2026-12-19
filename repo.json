@@ -131,8 +131,8 @@
     "Author": "Luci",
     "Name": "Customize++",
     "InternalName": "CustomizePlus",
-    "AssemblyVersion": "2.0.0.0",
-    "TestingAssemblyVersion": "2.0.0.0",
+    "AssemblyVersion": "2.0.0.1",
+    "TestingAssemblyVersion": "2.0.0.1",
     "Description": "A drop-in replacement for Customize+ that edits your character's bones beyond FFXIV's limits, with a bone map, an on-screen bone gizmo, a glow on the part of the body a bone moves, multi-bone editing and per-bone undo. Uses Customize+'s profiles, templates, commands and IPC, so only one of the two can be installed. Based on Customize+ by Risa and contributors.",
     "Punchline": "Customize your character beyond FFXIV's limitations.",
     "ApplicableVersion": "any",
@@ -151,7 +151,7 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": true,
-    "LastUpdate": 1797639196,
-    "Changelog": "### 2.0.0\n- First testing release. Customize++ replaces Customize+ and keeps its profiles, templates and settings: disable or remove Customize+ first.\n- Bone map with body, face and hair pictures, and an All bones list.\n- On-screen bone gizmo, with a point mode that moves a picked point on the mesh.\n- The part of the body a bone moves glows while you hover or select it.\n- Select and edit several bones at once; per-bone edit history with Ctrl+Z / Ctrl+Y.\n- Split a profile by body region into a new profile."
+    "LastUpdate": 1797640054,
+    "Changelog": "### 2.0.0.1\n- New plugin icon.\n\n### 2.0.0\n- First testing release. Customize++ replaces Customize+ and keeps its profiles, templates and settings: disable or remove Customize+ first.\n- Bone map with body, face and hair pictures, and an All bones list.\n- On-screen bone gizmo, with a point mode that moves a picked point on the mesh.\n- The part of the body a bone moves glows while you hover or select it.\n- Select and edit several bones at once; per-bone edit history with Ctrl+Z / Ctrl+Y.\n- Split a profile by body region into a new profile."
   }
 ]
