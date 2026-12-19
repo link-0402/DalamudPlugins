@@ -22,3 +22,4 @@ This repository contains only the shared index and documentation. Plugin source 
 | [Universal Mod Converter](https://github.com/link-0402/Universal-Mod-Converter) | [link-0402/Universal-Mod-Converter](https://github.com/link-0402/Universal-Mod-Converter) |
 | [Look At Me](https://github.com/link-0402/LookAtMe) | [link-0402/LookAtMe](https://github.com/link-0402/LookAtMe) |
 | [Instant Pose](https://github.com/link-0402/Instant-Pose) (testing builds only) | [link-0402/Instant-Pose](https://github.com/link-0402/Instant-Pose) |
+| [Customize++](https://github.com/link-0402/CustomizePlusPlus) (testing builds only) | [link-0402/CustomizePlusPlus](https://github.com/link-0402/CustomizePlusPlus) |
