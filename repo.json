@@ -102,8 +102,8 @@
     "Author": "Luci",
     "Name": "Instant Pose",
     "InternalName": "InstantPose",
-    "AssemblyVersion": "0.1.0.0",
-    "TestingAssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.2.0.0",
+    "TestingAssemblyVersion": "0.2.0.0",
     "Description": "Pose actors, edit bones and build GPose scenes: bone posing with a gizmo, IK and mirroring, actors, camera, lighting, environment and stage tools.",
     "Punchline": "Posing and scene tools for GPose.",
     "ApplicableVersion": "any",
@@ -126,8 +126,8 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": true,
-    "LastUpdate": 1797638745,
-    "Changelog": "### 0.1.0\n- First testing release."
+    "LastUpdate": 1797650869,
+    "Changelog": "### 0.2.0\n- GPose Together: faces no longer twist while poses stream, and other members' poses land while you edit your own actor.\n- GPose Together: members' GPose looks reach the others' stand-ins.\n- GPose Together: the scene is controlled by a remote; the host holds it, any member can ask for it, and the host can take it back.\n- GPose Together: a party and friends list with Join and Invite.\n- GPose Together: members looking through the same camera share its view.\n- GPose Together: shader lights, height fog, status effects and Animation window playback sync to the other members.\n- Other members' actors can no longer be posed in the posing window.\n- Shader lights move to the Lights menu; Effects' Reset all keeps them.\n- Height fog moves to World; environment Copy and Paste carry the fog.\n- Void mode also hides re-applied scenery, grass and characters.\n- The Animation window no longer crashes on Stop.\n- New plugin icon and a light red accent.\n\n### 0.1.0\n- First testing release."
   },
   {
     "Author": "Luci",
