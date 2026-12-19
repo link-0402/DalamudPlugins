@@ -1,24 +1,6 @@
 [
   {
     "Author": "Luci",
-    "Name": "WindowResize+",
-    "InternalName": "WindowResizePlus",
-    "AssemblyVersion": "1.0.0.0",
-    "Description": "WindowResize+ sets the FFXIV game window to an arbitrary size beyond your display resolution. It is useful for high-resolution screenshots without going fullscreen and requires borderless or windowed mode.",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "Punchline": "Resize your FFXIV window beyond your display resolution.",
-    "RepoUrl": "https://github.com/link-0402/WindowResizePlus",
-    "IconUrl": "https://raw.githubusercontent.com/link-0402/WindowResizePlus/main/WindowResizePlus/images/icon.png",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/link-0402/WindowResizePlus/releases/latest/download/WindowResizePlus.zip",
-    "DownloadLinkUpdate": "https://github.com/link-0402/WindowResizePlus/releases/latest/download/WindowResizePlus.zip",
-    "LastUpdate": 1788767796,
-    "Changelog": "### 1.0.0\n- First standalone WindowResize+ release.\n- Added editable target dimensions, resolution presets, a resolution toggle, and a configurable hotkey (F10 by default).\n- The resized game window stays centered.\n- Added optional preservation of game HUD, GPose controls, and ordinary Dalamud plugin window scale and placement across resolution and aspect-ratio changes.\n- Added serialized resize/restoration handling, safer failure reporting and retry behavior, multi-monitor coordinate support, and automated regression tests.\n- /wresize toggles the plugin window."
-  },
-  {
-    "Author": "Luci",
     "Name": "XIV Instant Edit",
     "InternalName": "InstantEdit",
     "AssemblyVersion": "3.0.3.0",
@@ -114,5 +96,35 @@
     "IsTestingExclusive": false,
     "LastUpdate": 1794661771,
     "Changelog": "### 1.1.0\n- New search box at the top of the list: type part of a name to highlight every nearby player whose name contains it, with a name label.\n- Fixed pausing and blocking players in PlayerSync on its current versions.\n\n### 1.0.0\n- First release.\n- A list of everyone targeting you, with who looked earlier and the emotes they aim at you.\n- Hover a name to find them in the world; right-click to send a tell, open them in XIV Instant Messenger, target them, focus the camera on them and more.\n- Optional sound alerts, and a hotkey to pause or block players in Lightless Sync and PlayerSync."
+  },
+  {
+    "Author": "Luci",
+    "Name": "Instant Pose",
+    "InternalName": "InstantPose",
+    "AssemblyVersion": "0.1.0.0",
+    "TestingAssemblyVersion": "0.1.0.0",
+    "Description": "Pose actors, edit bones and build GPose scenes: bone posing with a gizmo, IK and mirroring, actors, camera, lighting, environment and stage tools.",
+    "Punchline": "Posing and scene tools for GPose.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/link-0402/Instant-Pose",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/link-0402/Instant-Pose/releases/latest/download/InstantPose.zip",
+    "DownloadLinkUpdate": "https://github.com/link-0402/Instant-Pose/releases/latest/download/InstantPose.zip",
+    "DownloadLinkTesting": "https://github.com/link-0402/Instant-Pose/releases/latest/download/InstantPose.zip",
+    "Tags": [
+      "gpose",
+      "pose",
+      "posing"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": true,
+    "LastUpdate": 1797638745,
+    "Changelog": "### 0.1.0\n- First testing release."
   }
 ]
