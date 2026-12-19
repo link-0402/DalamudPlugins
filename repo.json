@@ -75,6 +75,7 @@
     "Punchline": "See who's looking at you.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/link-0402/LookAtMe",
+    "IconUrl": "https://raw.githubusercontent.com/link-0402/LookAtMe/main/LookAtMe/images/icon.png",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
