@@ -3,7 +3,7 @@
     "Author": "Luci",
     "Name": "XIV Instant Edit",
     "InternalName": "InstantEdit",
-    "AssemblyVersion": "3.0.3.0",
+    "AssemblyVersion": "3.0.4.0",
     "Description": "Enables easy importing of Penumbra model files in Blender and exporting them back to the game with just a single click. Provides various utilities and settings to make mod creation and editing easier and faster.",
     "Punchline": "Send Penumbra model files to Blender and back with a single click.",
     "ApplicableVersion": "any",
@@ -27,8 +27,8 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797338446,
-    "Changelog": "### 3.0.3\n- Animations: Load as different race on an actor's right-click menu edits another race's version of an emote for your character.\n- Animations: Use for and All races give a finished moving face to every race and face, also in your expression library.\n- Animations: emotes that play differently without a target, such as /dote, are listed and saved as a pair, and the save popup's No sounds option tick chooses whether a copy without sounds is written.\n- Make face asymmetric: Automatically only rewrites textures and never splits the face model.\n- Fixes for animations from swap-only mods, looped sounds, the face texture centre line and Xaela, Lost, Veena and Au Ra skin materials.\n- The Blender add-on updates to 3.0.3: Hair Wind works on imported mod hair, and a greyed out Use Create Mashup says why."
+    "LastUpdate": 1797645166,
+    "Changelog": "### 3.0.4\n- Your character's name is never shown, saved or sent: it shows as You, and as Character in Blender.\n- Animations: a face's All races tick also works for New mod, New option and In place, and face saves for every race and lip sync no longer skip faces a skeleton mod also ships.\n- Timeline: models with a single bone can be props, placed with a Move and Rotate gizmo and a searchable bone list.\n- Mod Browser: Create Mashup accepts mods with thousands of meta entries or case-twin group names, and mashups keep other mods' body skin materials.\n- Mod Browser: meshes on your skin stay on your skin and no longer warn, and a problem repeated across models shows once.\n- Fixes for the option list scrolling back and face asymmetry material matching.\n- The Blender add-on updates to 3.0.4: Weight Paint no longer lags after you pick another bone."
   },
   {
     "Author": "Luci",
