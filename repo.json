@@ -134,14 +134,12 @@
     "Name": "Customize++",
     "InternalName": "CustomizePlusPlus",
     "AssemblyVersion": "1.0.0.0",
-    "TestingAssemblyVersion": "1.0.0.0",
     "Description": "Customize++ needs Customize+ installed and enabled, and builds on it: Customize+ keeps applying your profiles and templates, saving them and answering other plugins, while Customize++ gives you a new window to edit them. Edit your character's bones beyond FFXIV's limits with a bone map, an on-screen bone gizmo, a glow on the part of the body a bone moves, multi-bone editing and per-bone undo. Open it with /c++ or /customize++. Based on Customize+ by Risa and contributors.",
     "Punchline": "A new bone editor for Customize+: a bone map, an on-screen gizmo and more. Needs Customize+ installed.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/link-0402/CustomizePlusPlus",
     "IconUrl": "https://raw.githubusercontent.com/link-0402/CustomizePlusPlus/main/Data/icon.png",
     "DalamudApiLevel": 15,
-    "TestingDalamudApiLevel": 15,
     "LoadPriority": 0,
     "DownloadLinkInstall": "https://github.com/link-0402/CustomizePlusPlus/releases/latest/download/CustomizePlusPlus.zip",
     "DownloadLinkUpdate": "https://github.com/link-0402/CustomizePlusPlus/releases/latest/download/CustomizePlusPlus.zip",
@@ -152,7 +150,7 @@
       "Character"
     ],
     "IsHide": false,
-    "IsTestingExclusive": true,
+    "IsTestingExclusive": false,
     "LastUpdate": 1797741268,
     "Changelog": "### 1.0.0.0\n- Customize++ now runs next to Customize+ instead of replacing it: install and enable Customize+, which keeps applying, saving and syncing your profiles and templates.\n- New editor window on top of Customize+: bone map, on-screen bone gizmo, bone glow, multi-bone editing, per-bone undo with Ctrl+Z / Ctrl+Y, profile split.\n- Open it with /c++ or /customize++."
   }
