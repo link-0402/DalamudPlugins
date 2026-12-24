@@ -153,5 +153,36 @@
     "IsTestingExclusive": false,
     "LastUpdate": 1797741268,
     "Changelog": "### 1.0.0.0\n- Customize++ now runs next to Customize+ instead of replacing it: install and enable Customize+, which keeps applying, saving and syncing your profiles and templates.\n- New editor window on top of Customize+: bone map, on-screen bone gizmo, bone glow, multi-bone editing, per-bone undo with Ctrl+Z / Ctrl+Y, profile split.\n- Open it with /c++ or /customize++."
+  },
+  {
+    "Author": "Luci",
+    "Name": "Plappy",
+    "InternalName": "Plappy",
+    "AssemblyVersion": "0.1.0.0",
+    "TestingAssemblyVersion": "0.1.0.0",
+    "Description": "Finds the partner animations in your Penumbra mods, shows them with previews, favourites and categories, and plays one on you and your partners: lined up and in time.",
+    "Punchline": "A library of partner animations that plays them on everyone taking part.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/link-0402/Plappy",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/link-0402/Plappy/releases/latest/download/Plappy.zip",
+    "DownloadLinkUpdate": "https://github.com/link-0402/Plappy/releases/latest/download/Plappy.zip",
+    "DownloadLinkTesting": "https://github.com/link-0402/Plappy/releases/latest/download/Plappy.zip",
+    "Tags": [
+      "animation",
+      "emote",
+      "partner",
+      "pair"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": true,
+    "LastUpdate": 1798079067,
+    "Changelog": "### 0.1.0\n- The first version: a library of the partner animations in your Penumbra mods, with moving previews, favorites, categories and search.\n- Play one with your partners: lined up, and started at the same moment for everyone. This needs Slappy & Grabby on both sides.\n- Play one in GPose with partners Plappy adds there.\n- If your partner doesn't have the mod, the sync plugin you both use sends them the animation.\n- An animation can start Slappy & Grabby's DPS and end it when it ends. Plappy picks who gives and who receives, or you set it under Edit roles.\n- Move and turn your character with arrows and a ring, and keep the position with the animation. This needs Simple Heels."
   }
 ]
