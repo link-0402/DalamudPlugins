@@ -3,7 +3,7 @@
     "Author": "Luci",
     "Name": "XIV Instant Edit",
     "InternalName": "InstantEdit",
-    "AssemblyVersion": "3.0.4.0",
+    "AssemblyVersion": "3.1.0.0",
     "Description": "Enables easy importing of Penumbra model files in Blender and exporting them back to the game with just a single click. Provides various utilities and settings to make mod creation and editing easier and faster.",
     "Punchline": "Send Penumbra model files to Blender and back with a single click.",
     "ApplicableVersion": "any",
@@ -27,8 +27,8 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797645166,
-    "Changelog": "### 3.0.4\n- Your character's name is never shown, saved or sent: it shows as You, and as Character in Blender.\n- Animations: a face's All races tick also works for New mod, New option and In place, and face saves for every race and lip sync no longer skip faces a skeleton mod also ships.\n- Timeline: models with a single bone can be props, placed with a Move and Rotate gizmo and a searchable bone list.\n- Mod Browser: Create Mashup accepts mods with thousands of meta entries or case-twin group names, and mashups keep other mods' body skin materials.\n- Mod Browser: meshes on your skin stay on your skin and no longer warn, and a problem repeated across models shows once.\n- Fixes for the option list scrolling back and face asymmetry material matching.\n- The Blender add-on updates to 3.0.4: Weight Paint no longer lags after you pick another bone."
+    "LastUpdate": 1798091041,
+    "Changelog": "### 3.1.0\n- Tours: short guided tours walk you through each window. Open them with the Tours button or /ie tour.\n- On Screen: remove, split or add toggles to a model's parts in game, and the list follows what your character has loaded.\n- Quick Actions: 'Add body parts' puts your body mod's piercings and pubes on tops and bottoms that leave them out.\n- Mod Browser: edit a whole mod without going to Penumbra: files, swaps, metadata, groups and options, with undo and redo.\n- Mod windows: Check groups similar problems, and Clean up lists every file it moves or removes.\n- Physics: the new Simple mode sets how a body part moves with four sliders.\n- Timeline: blends between cuts move naturally, and Fix clipping also keeps hands out of a partner's body.\n- Timeline: append animations, mirror them, loop a section and add a layer preset to several animations at once.\n- Texture Editor: your adjustments, paint and overlays stay editable after you save.\n- Settings: Copy report copies versions, settings and recent errors for a bug report.\n- Many fixes across textures, materials, physics, animations and Substance Painter. The full list is in the plugin's changelog.\n- The Blender add-on updates to 3.1.0: better Remove Hidden Vertices, no more crack at the neck of exported faces, and faster sends."
   },
   {
     "Author": "Luci",
