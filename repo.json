@@ -156,7 +156,7 @@
     "Author": "Luci",
     "Name": "Plappy",
     "InternalName": "Plappy",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.1.0",
     "Description": "Finds the partner animations in your Penumbra mods, shows them with previews, favourites and categories, and plays one on you and your partners: lined up and in time.",
     "Punchline": "A library of partner animations that plays them on everyone taking part.",
     "ApplicableVersion": "any",
@@ -178,7 +178,7 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798079067,
-    "Changelog": "### 1.0.0\n- The first version: a library of the partner animations in your Penumbra mods, with moving previews, favorites, categories and search.\n- Play one with your partners: lined up, and started at the same moment for everyone. This needs Slappy & Grabby on both sides.\n- Play one in GPose with partners Plappy adds there.\n- If your partner doesn't have the mod, the sync plugin you both use sends them the animation.\n- An animation can start Slappy & Grabby's DPS and end it when it ends. Plappy picks who gives and who receives, or you set it under Edit roles.\n- Move and turn your character with arrows and a ring, and keep the position with the animation. This needs Simple Heels."
+    "LastUpdate": 1798092865,
+    "Changelog": "### 1.0.1\n- Many more partner animations are found: Plappy now goes by your Penumbra folders too (2P, 3P and so on), not only by the mods' names. Set yours under Partner folders in the settings.\n- Without a chair or bed, or without the emote unlocked, your character sits on the ground and the animation plays there, so people around you see it too.\n- Partners who would face away from each other are turned around automatically. Change it with Facing under Edit roles.\n- Roles are guessed better: a pair split over two mods, or a male and a female version on one emote. If a mod has a role on several emotes, you can pick which one plays.\n- The partner list shows whoever can take part first, and says what the others need. Playing with others needs Slappy & Grabby 0.1.1874 or newer.\n- Fixed: Moving yourself with Simple Heels moved your partners too.\n- Fixed: Some emotes you have unlocked weren't found.\n\n### 1.0.0\n- The first version: a library of the partner animations in your Penumbra mods, with moving previews, favorites, categories and search.\n- Play one with your partners: lined up, and started at the same moment for everyone. This needs Slappy & Grabby on both sides.\n- Play one in GPose with partners Plappy adds there.\n- If your partner doesn't have the mod, the sync plugin you both use sends them the animation.\n- An animation can start Slappy & Grabby's DPS and end it when it ends. Plappy picks who gives and who receives, or you set it under Edit roles.\n- Move and turn your character with arrows and a ring, and keep the position with the animation. This needs Simple Heels."
   }
 ]
