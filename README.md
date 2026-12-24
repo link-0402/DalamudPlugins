@@ -21,6 +21,6 @@ This repository contains only the shared index and documentation. Plugin source 
 | [XIV Instant Edit](https://github.com/link-0402/XIV-Instant-Edit) | [link-0402/XIV-Instant-Edit](https://github.com/link-0402/XIV-Instant-Edit) |
 | [Universal Mod Converter](https://github.com/link-0402/Universal-Mod-Converter) | [link-0402/Universal-Mod-Converter](https://github.com/link-0402/Universal-Mod-Converter) |
 | [Look At Me](https://github.com/link-0402/LookAtMe) | [link-0402/LookAtMe](https://github.com/link-0402/LookAtMe) |
-| [Instant Pose](https://github.com/link-0402/Instant-Pose) (testing builds only) | [link-0402/Instant-Pose](https://github.com/link-0402/Instant-Pose) |
+| [Instant Pose](https://github.com/link-0402/Instant-Pose) | [link-0402/Instant-Pose](https://github.com/link-0402/Instant-Pose) |
 | [Customize++](https://github.com/link-0402/CustomizePlusPlus) | [link-0402/CustomizePlusPlus](https://github.com/link-0402/CustomizePlusPlus) |
 | [Plappy](https://github.com/link-0402/Plappy) | [link-0402/Plappy](https://github.com/link-0402/Plappy) |
