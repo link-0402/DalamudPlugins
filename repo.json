@@ -161,6 +161,7 @@
     "Punchline": "A library of partner animations that plays them on everyone taking part.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/link-0402/Plappy",
+    "IconUrl": "https://raw.githubusercontent.com/link-0402/Plappy/main/Plappy/images/icon.png",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
