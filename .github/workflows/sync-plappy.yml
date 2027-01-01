@@ -1,0 +1,32 @@
+name: Sync Plappy
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: sync-plappy
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check latest stable Plappy release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/sync_plappy.py
+      - name: Validate repo.json
+        shell: pwsh
+        run: ./.github/scripts/validate.ps1
+      - name: Publish changed index
+        run: |
+          if git diff --quiet -- repo.json; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync Plappy with its latest release" -- repo.json
+          git push origin HEAD:main
